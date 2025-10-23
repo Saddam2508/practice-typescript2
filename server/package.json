@@ -16,8 +16,8 @@
     "sequelize": "^6.37.7"
   },
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js",
     "sequelize:migrate": "npx sequelize-cli db:migrate",
     "sequelize:seed": "npx sequelize-cli db:seed:all"
   },
